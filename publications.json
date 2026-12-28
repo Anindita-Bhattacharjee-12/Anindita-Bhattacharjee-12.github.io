@@ -3,14 +3,50 @@
     {
       "title": "SpatioTrace: An Interpretable Framework for Copy-Recall Divergence Analysis in ROCF Drawings",
       "authors": [
-        "Anindita Bhattacharjee*",
-        "Sultanul Arifeen Hamim",
+        "A. Bhattacharjee*",
+        "S. A. Hamim",
         "M. F. Mridha",
-        "Md. Jakir Hossen"
+        "Md. J. Hossen"
       ],
-      "venue": "Under review at IEEE Transactions on Neural Systems and Rehabilitation Engineering (TNSRE), 2026.",
+      "venue": "Manuscript ready for submission",
       "selected": 1,
       "links": {}
     }
   ]
 }
+
+{
+  "publications": [
+    {
+      "title": "Towards Proactive Therapist Intervention Prediction in Serious-Game Therapy for Children with Autism Spectrum Disorder: An Empirical Study on the Engagnition Dataset",
+      "authors": [
+        "A. Bhattacharjee*",
+        "A. A. Hasib",
+        "M. I. Hasan",
+        "S. I. Hasan",
+        "D. Nandi",
+        "Md. K. Morol"
+      ],
+      "venue": "Manuscript ready for submission",
+      "selected": 2,
+      "links": {}
+    }
+  ]
+}
+
+
+{
+  "publications": [
+    {
+      "title": "Hidden in the Layers: Internal Representations for Human-AI Code Authorship Attribution",
+      "authors": [
+        "A. Bhattacharjee*",
+        "Md. K. Morol"
+      ],
+      "venue": "Manuscript in preparation",
+      "selected": 3,
+      "links": {}
+    }
+  ]
+}
+
